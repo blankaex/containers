@@ -11,7 +11,6 @@ def main
       check_docker([
         "blocky",
         "nginx-ui",
-        "syncplay",
         "uptime-kuma",
         "portracker"
       ])
@@ -25,6 +24,7 @@ def main
         "szurubooru-client",
         "szurubooru-server",
         "szurubooru-database",
+        "syncplay",
         "searxng",
         "qbittorrent",
         "portracker",
